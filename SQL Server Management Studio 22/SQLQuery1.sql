@@ -1,0 +1,3 @@
+USE CDMS;
+GO
+SELECT * FROM Student;

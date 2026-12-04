@@ -1,0 +1,1 @@
+update worker set sex = 'male',age = 23;
